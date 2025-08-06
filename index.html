@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>CSS Blur Image Effect</title>
+		<style type="text/css">
+
+		.blur-container,
+		.blur-image,
+		.circle-image {
+			width: 800px;
+			height: 600px;
+
+		}
+
+		.blur-container {
+			position: relative;
+			overflow: hidden;
+		}
+
+		.blur-image,
+		.circle-image {
+			background: url('img.jpg') center center;
+			background-size: cover;
+			transform: scale(1.03);
+
+		}
+		
+		.circle-container {
+			position: absolute;
+			width: 500px;
+			height: 500px;
+			border-radius: 50%;
+			border: 2px solid #ffffff;
+			box-sizing: border-box;
+			overflow: hidden;
+			top: 50%;
+			left: 50%;
+			margin-top: -250px;
+			margin-left: -250px;
+		}
+
+		.circle-image {
+			position: absolute;
+			top: -52px;
+			left: -152px;
+		}
+
+		.blur-image {
+			-webkit-filter: blur(5px);
+	    	filter: blur(5px);
+	    	filter: progid:DXImageTransform.Microsoft.Blur(PixelRadius='5');
+		}
+
+		.caption {
+			position: absolute;
+			bottom: 30px;
+			left: 0px;
+			background: rgba(255, 255, 255, 0.7);
+			width: 35%;
+			padding: 20px;
+		}
+
+		h3,
+		p {
+			font-family: 'Tahoma', sans-serif;
+			color: #333;
+			margin: 5px 0px;
+		}
+
+
+		/* Fullwidth caption verison */
+
+		.fullwidth-caption .circle-container {
+			position: absolute;
+			width: 800px;
+			height: 500px;
+			border-radius: 0;
+			border: 0;
+			box-sizing: border-box;
+			overflow: hidden;
+			top: 0;
+			left: 0;
+			margin: 0;
+		}
+
+		.fullwidth-caption .circle-image {
+			position: absolute;
+			top: 0;
+			left: 0;
+		}
+		.fullwidth-caption .caption {
+			position: absolute;
+			bottom: 0px;
+			left: 0px;
+			background: rgba(255, 255, 255, 0.4);
+			width: 100%;
+			height: 100px;
+			padding: 20px;
+			box-sizing: border-box;
+		}
+
+		/* Sidebar caption verison */
+
+		.sidebar-caption .circle-container {
+			position: absolute;
+			width: 550px;
+			height: 600px;
+			border-radius: 0;
+			border: 0;
+			box-sizing: border-box;
+			overflow: hidden;
+			top: 0;
+			left: initial;
+			right: 0;
+			margin: 0;
+		}
+
+		.sidebar-caption .circle-image {
+			position: absolute;
+			top: 0;
+			left: initial;
+			right: 0;
+		}
+		.sidebar-caption .caption {
+			position: absolute;
+			top: 0px;
+			left: 0px;
+			background: rgba(255, 255, 255, 0.4);
+			width: 250px;
+			height: 100%;
+			padding: 20px;
+			box-sizing: border-box;
+		}
+		
+
+		
+		</style>
+	</head>
+	<body>
+		
+		<div class="blur-container">
+			<div class="blur-image">
+			</div>
+			<div class="circle-container">
+				<div class="circle-image">
+				</div>
+			</div>
+			<div class="caption">
+				<h3>Who's a good boy?</h3>
+				<p>Wesley knows who the good boy is</p>
+			</div>
+		</div>
+
+		<br/>
+
+		<div class="blur-container fullwidth-caption">
+			<div class="blur-image">
+			</div>
+			<div class="circle-container">
+				<div class="circle-image">
+				</div>
+			</div>
+			<div class="caption">
+				<h3>Who's a good boy?</h3>
+				<p>Wesley knows who the good boy is</p>
+			</div>
+		</div>
+
+		<br/>
+
+		<div class="blur-container sidebar-caption">
+			<div class="blur-image">
+			</div>
+			<div class="circle-container">
+				<div class="circle-image">
+				</div>
+			</div>
+			<div class="caption">
+				<h3>Who's a good boy?</h3>
+				<p>Wesley knows who the good boy is</p>
+			</div>
+		</div>
+
+	</body>
+</html>
